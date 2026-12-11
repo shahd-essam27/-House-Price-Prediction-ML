@@ -1,0 +1,6 @@
+Model,Complexity Measure,Count
+Linear Regression,Input coefficients,89
+Random Forest,Total tree nodes,320340
+SVR,Support vectors,3106
+1D-CNN,Network parameters,276705
+Bayesian Ridge,Input coefficients,89
